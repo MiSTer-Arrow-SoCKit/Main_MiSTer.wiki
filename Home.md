@@ -27,7 +27,7 @@ DE10-Standard port of MiSTer scales original video resolution to a standard VGA 
 
 You can find the dip switches on the bottom-left corner:
 
-<img width="762" alt="MiSTer-DE10-Standard-DIP-switches1" src="https://user-images.githubusercontent.com/48863050/55109151-6ab4ca00-50d5-11e9-8bab-938d6fcbe436.png">
+![arrow-sockit](https://user-images.githubusercontent.com/48859672/69756600-2e9da180-115b-11ea-94fd-01071370c4af.jpg)
  
  
 
