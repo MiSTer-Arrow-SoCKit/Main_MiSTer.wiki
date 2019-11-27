@@ -47,7 +47,7 @@ If you miss this step your board is not able to boot-up from the SDCard and not 
 You need to set to high / up position all slide switches:
 
 
-<img width="750" alt="Slide-Switches" src="https://user-images.githubusercontent.com/48859672/55659688-01366900-5803-11e9-8dfb-a2b4f4a51acb.PNG">
+![arrow-sockit-switches-mister](https://user-images.githubusercontent.com/48859672/69759399-50e6ed80-1162-11ea-80ae-107a704c3b08.jpg)
 
 
 
