@@ -31,13 +31,13 @@ Arrow SoCKit port of MiSTer scales original video resolution to a standard VGA r
 
 You can find the dip switches on the bottom-left corner:
 
-![arrow-sockit](https://user-images.githubusercontent.com/48859672/69756600-2e9da180-115b-11ea-94fd-01071370c4af.jpg)
- 
- 
+![arrow-sockit-back-pinout](https://user-images.githubusercontent.com/48859672/69758447-d3ba7900-115f-11ea-915b-8454546a6d49.jpg)
+
+![IMG_5835](https://user-images.githubusercontent.com/48859672/69758598-3ca1f100-1160-11ea-88a4-db632eba3c17.JPG)
 
 Zoomed dip switch status:
 
-<img width="330" alt="MiSTer-DE10-Standard-DIP-switches2" src="https://user-images.githubusercontent.com/48863050/55109216-93d55a80-50d5-11e9-976a-3ac99f1fdc87.png">
+![Arrow-SocKit-Linux-Boot](https://user-images.githubusercontent.com/48859672/69758819-de294280-1160-11ea-9c01-fbff33f66ba9.png)
 
 If you miss this step your board is not able to boot-up from the SDCard and not able to load the menu.rbf file and your video output will be blank.
 
