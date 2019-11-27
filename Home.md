@@ -13,7 +13,7 @@ This port leverages all built-in hardware capabilities of the board:
 
 All ported and tested cores for Arrow SoCKit will be available under this Wiki main index page.
 
-![MiSTer-DE10-Standard](https://user-images.githubusercontent.com/48863050/55107010-8e294600-50d0-11e9-8718-ee592f3e6f1a.jpg)
+![arrow-sockit](https://user-images.githubusercontent.com/48859672/69756600-2e9da180-115b-11ea-94fd-01071370c4af.jpg)
 
 ![MiSTer-DE10-Standard-pinout](https://user-images.githubusercontent.com/48859672/55236479-50dbca00-5230-11e9-9db0-d009b119f8e2.jpg)
 
