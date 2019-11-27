@@ -15,7 +15,7 @@ All ported and tested cores for Arrow SoCKit will be available under this Wiki m
 
 ![arrow-sockit](https://user-images.githubusercontent.com/48859672/69756600-2e9da180-115b-11ea-94fd-01071370c4af.jpg)
 
-![MiSTer-DE10-Standard-pinout](https://user-images.githubusercontent.com/48859672/55236479-50dbca00-5230-11e9-9db0-d009b119f8e2.jpg)
+![arrow-sockit-front-pinout](https://user-images.githubusercontent.com/48859672/69756714-6dcbf280-115b-11ea-9103-71b166ce1450.jpg)
 
 DE10-Standard is a large FPGA, big systems can be created. It's also possible to add support from ARM side. For example TZX tape format can be parsed on ARM and then send to FPGA. Firmware is not limited by code size or available RAM. It'e even possible to emulate some parts of system on ARM which is not available in FPGA (so-called hybrid emulator).
 
