@@ -63,7 +63,7 @@ Tested cards: Kingston/Sandisk 8/12/32gb micro sd.
 
 You have to configure the basic things, at least vga scaler mode in order to see picture on a standard VGA monitor and volumectl, otherwise the sound volume will be too high and it will cause audio distortion for Wolfson audio chip on DE10-Standard.
 
-[Recommended DE10-Standard MiSTer.ini](https://github.com/MiSTer-Arrow-SoCKit/Main_MiSTer/blob/master/MiSTer.ini)
+[Recommended Arrow SoCKit MiSTer.ini](https://github.com/MiSTer-Arrow-SoCKit/Main_MiSTer/blob/master/MiSTer.ini)
 
 [MiSter.ini wiki page](https://github.com/MiSTer-Arrow-SoCKit/Main_MiSTer/wiki/Configuration-Files)
 
