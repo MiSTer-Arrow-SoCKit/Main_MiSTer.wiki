@@ -57,26 +57,26 @@ Tested cards: Kingston/Sandisk 8/12/32gb micro sd.
 
 **4. Download SD-Installer-Win64_MiSTer latest release and install to the SD Card**
 
-[SD-Installer-Win64_MiSTer](https://github.com/MiSTer-DE10-Standard/SD-Installer-Win64_MiSTer)
+[SD-Installer-Win64_MiSTer](https://github.com/MiSTer-Arrow-SoCKit/SD-Installer-Win64_MiSTer)
 
 **5. Configure /media/fat/config/MiSTer.ini**
 
 You have to configure the basic things, at least vga scaler mode in order to see picture on a standard VGA monitor and volumectl, otherwise the sound volume will be too high and it will cause audio distortion for Wolfson audio chip on DE10-Standard.
 
-[Recommended DE10-Standard MiSTer.ini](https://github.com/MiSTer-DE10-Standard/Main_MiSTer/blob/master/MiSTer.ini)
+[Recommended DE10-Standard MiSTer.ini](https://github.com/MiSTer-Arrow-SoCKit/Main_MiSTer/blob/master/MiSTer.ini)
 
-[MiSter.ini wiki page](https://github.com/MiSTer-DE10-Standard/Main_MiSTer/wiki/Configuration-Files)
+[MiSter.ini wiki page](https://github.com/MiSTer-Arrow-SoCKit/Main_MiSTer/wiki/Configuration-Files)
 
 
 **6. Download Menu_Mister (Boot Menu) and copy to the memory card / overwrite existing menu.rbf file**
 
-Download the latest [Menu Core](https://github.com/MiSTer-DE10-Standard/Menu_MiSTer) to the MiSTer_Data windows partition of your Micro SD card and rename the release file for example menu_20XXXXXX.rbf filename format to simply menu.rbf and overwrite existing menu.rbf file on the SD Card.
+Download the latest [Menu Core](https://github.com/MiSTer-Arrow-SoCKit/Menu_MiSTer) to the MiSTer_Data windows partition of your Micro SD card and rename the release file for example menu_20XXXXXX.rbf filename format to simply menu.rbf and overwrite existing menu.rbf file on the SD Card.
 
-**7. Download the wished DE10-standard compatible Cores and copy to the memory card partition**
+**7. Download the wished Arrow SoCKit compatible Cores and copy to the memory card partition**
 
 You can find core list on the right sidebar box.
 
-[DE10-Standard ported Cores](https://github.com/MiSTer-DE10-Standard/Main_MiSTer/wiki/_Sidebar)
+[Arrow SoCKit ported Cores](https://github.com/MiSTer-Arrow-SoCKit/Main_MiSTer/wiki/_Sidebar)
 
 
 This project brought to you by
