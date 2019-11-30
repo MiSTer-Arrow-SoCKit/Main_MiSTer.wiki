@@ -5,6 +5,7 @@
 
 ### Cores:
 * [Apple 1](https://github.com/MiSTer-Arrow-SoCKit/Apple-I_MiSTer)
+* [Atari 2600](https://github.com/MiSTer-Arrow-SoCKit)
 * [Genesis, Megadrive](https://github.com/MiSTer-Arrow-SoCKit/Genesis_MiSTer)
 
 ### Others:
