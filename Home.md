@@ -1,6 +1,6 @@
 ## Welcome to the Arrow SoCKit Edition of MiSTer - Main_MiSTer!
 
-**MiSTer Cores including VIP versions under porting to Arrow SoCKit FPGA Board ** (Cyclone V) 
+** MiSTer Cores including VIP versions under porting to Arrow SoCKit FPGA Board ** (Cyclone V) 
 
 Arrow SoCKit is a rich hardware to run MiSTer Menu and VIP version Cores including scandoubler.
 Without HSMC-GPIO adatper you cannot attach SDRAM, so it is is better to invest into.
