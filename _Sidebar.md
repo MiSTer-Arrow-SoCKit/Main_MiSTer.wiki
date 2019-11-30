@@ -4,6 +4,7 @@
 * [Menu_MiSTer](https://github.com/MiSTer-Arrow-SoCKit/Menu_MiSTer)
 
 ### Cores:
+* [Apple 1](https://github.com/MiSTer-Arrow-SoCKit/Apple-I_MiSTer)
 * [Genesis, Megadrive](https://github.com/MiSTer-Arrow-SoCKit/Genesis_MiSTer)
 
 ### Others:
