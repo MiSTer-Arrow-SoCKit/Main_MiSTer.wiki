@@ -1,7 +1,12 @@
 ### Tooling
 * [SD-Installer-Win64_MiSTer](https://github.com/MiSTer-Arrow-SoCKit/SD-Installer-Win64_MiSTer)
+
+## Essentials
+
 ### Menu Core
 * [Menu_MiSTer](https://github.com/MiSTer-Arrow-SoCKit/Menu_MiSTer)
+### MiSTer Main:
+* [Main_MiSTer](https://github.com/MiSTer-Arrow-SoCKit/Main_MiSTer)
 
 ## FPGA Cores
 
@@ -16,6 +21,12 @@
 * [Commodore 16, Plus/4](https://github.com/MiSTer-Arrow-SoCKit/C16_MiSTer)
 * [Commodore PET](https://github.com/MiSTer-Arrow-SoCKit/PET2001_MiSTer)
 * [Jupiter Ace](https://github.com/MiSTer-Arrow-SoCKit/Jupiter_MiSTer)
+* [TI-99/4A](https://github.com/MiSTer-Arrow-SoCKit/TI-99_4A_MiSTer)
+* [ZX81](https://github.com/MiSTer-Arrow-SoCKit/ZX81_MiSTer)
+
+### Eastern Computers
+* [Apogee](https://github.com/MiSTer-Arrow-SoCKit/Apogee_MiSTer)
+* [BK0011M](https://github.com/MiSTer-Arrow-SoCKit/BK0011M_MiSTer)
 
 ### 8-Bit Computers
 * in-progress
@@ -35,6 +46,3 @@
 * [Genesis/Megadrive](https://github.com/MiSTer-Arrow-SoCKit/Genesis_MiSTer)
 * [NeoGeo](https://github.com/MiSTer-Arrow-SoCKit/NeoGeo_MiSTer)
 * in-progress
-
-### Others:
-* [Main_MiSTer](https://github.com/MiSTer-Arrow-SoCKit/Main_MiSTer)
