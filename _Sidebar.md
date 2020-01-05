@@ -32,8 +32,7 @@
 * in-progress
 
 ### 16-bit and 32-bit Computers
-* in-progress
-* in-progress
+* [SNES](https://github.com/MiSTer-Arrow-SoCKit/SNES_MiSTer)
 
 ### Console - 1st and 2nd Gen
 * [Atari 2600](https://github.com/MiSTer-Arrow-SoCKit)
