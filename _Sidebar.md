@@ -27,11 +27,21 @@
 ### Eastern Computers
 * [Apogee](https://github.com/MiSTer-Arrow-SoCKit/Apogee_MiSTer)
 * [BK0011M](https://github.com/MiSTer-Arrow-SoCKit/BK0011M_MiSTer)
+* [Orao](https://github.com/MiSTer-DE1-SoC/Orao_MiSTer)
+* [Vector 06C](https://github.com/MiSTer-Arrow-SoCKit/Vector-06C_MiSTer)
+* [Specialist](https://github.com/MiSTer-DE10-Standard/Specialist_MiSTer)
 
 ### 8-Bit Computers
-* in-progress
+* [Amstrad CPC 6128](https://github.com/MiSTer-Arrow-SoCKit/Amstrad_MiSTer)
+* [Apple II+](https://github.com/MiSTer-Arrow-SoCKit/Apple-II_MiSTer)
+* [BBC Micro B,Master](https://github.com/MiSTer-Arrow-SoCKit/Apple-II_MiSTer)
+* [Commodore 64, Ultimax](https://github.com/MiSTer-Arrow-SoCKit/C64_MiSTer)
+* [Commodore VIC-20](https://github.com/MiSTer-Arrow-SoCKit/VIC20_MiSTer)
+* [MSX](https://github.com/MiSTer-Arrow-SoCKit/MSX_MiSTer)
+* [ZX Spectrum](https://github.com/MiSTer-Arrow-SoCKit/ZX-Spectrum_MISTer)
 
 ### 16-bit and 32-bit Computers
+* [ao486 (PC 386)](https://github.com/MiSTer-Arrow-SoCKit/ao486_MiSTer)
 * [SNES](https://github.com/MiSTer-Arrow-SoCKit/SNES_MiSTer)
 
 ### Console - 1st and 2nd Gen
