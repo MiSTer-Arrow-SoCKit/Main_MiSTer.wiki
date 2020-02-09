@@ -42,16 +42,28 @@
 
 ### 16-bit and 32-bit Computers
 * [ao486 (PC 386)](https://github.com/MiSTer-Arrow-SoCKit/ao486_MiSTer)
+* [Apple Macintosh Plus)](https://github.com/MiSTer-Arrow-SoCKit/MacPlus_MiSTer)
 * [SNES](https://github.com/MiSTer-Arrow-SoCKit/SNES_MiSTer)
 
 ### Console - 1st and 2nd Gen
-* [Atari 2600](https://github.com/MiSTer-Arrow-SoCKit)
+* [Astrocade](https://github.com/MiSTer-Arrow-SoCKit/Astrocade_MiSTer)
+* [Atari 2600](https://github.com/MiSTer-Arrow-SoCKit/Atari2600_MiSTer)
 * [Atari 5200](https://github.com/MiSTer-Arrow-SoCKit/Atari800_MiSTer)
+* [Pong](https://github.com/MiSTer-Arrow-SoCKit/Arcade-Pong_MiSTer)
+* [Vectrex](https://github.com/MiSTer-Arrow-SoCKit/Vectrex_MiSTer)
 
 ### Console - 3rd Gen
-* in-progress
+* [ColecoVision, SG-1000](https://github.com/MiSTer-Arrow-SoCKit/ColecoVision_MiSTer)
+* [Master System](https://github.com/MiSTer-Arrow-SoCKit/SMS_MiSTer)
+* [NES](https://github.com/MiSTer-Arrow-SoCKit/NES_MiSTer)
 
 ### Console - 4th Gen
 * [Genesis/Megadrive](https://github.com/MiSTer-Arrow-SoCKit/Genesis_MiSTer)
 * [NeoGeo](https://github.com/MiSTer-Arrow-SoCKit/NeoGeo_MiSTer)
-* in-progress
+* [SNES](https://github.com/MiSTer-Arrow-SoCKit/SNES_MiSTer)
+* [TurboGrafx 16 / PC Engine](https://github.com/MiSTer-Arrow-SoCKit/TurboGrafx16_MiSTer)
+
+### Console – Portables
+* [Gameboy, Gameboy Color](https://github.com/MiSTer-Arrow-SoCKit/Gameboy_MiSTer)
+* [GBA / Gameboy Advance](https://github.com/MiSTer-Arrow-SoCKit/GBA_MiSTer)
+* [Game Gear](https://github.com/MiSTer-Arrow-SoCKit/SMS_MiSTer)
