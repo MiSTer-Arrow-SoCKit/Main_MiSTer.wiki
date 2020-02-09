@@ -42,7 +42,7 @@
 
 ### 16-bit and 32-bit Computers
 * [ao486 (PC 386)](https://github.com/MiSTer-Arrow-SoCKit/ao486_MiSTer)
-* [Apple Macintosh Plus)](https://github.com/MiSTer-Arrow-SoCKit/MacPlus_MiSTer)
+* [Apple Macintosh Plus](https://github.com/MiSTer-Arrow-SoCKit/MacPlus_MiSTer)
 * [SNES](https://github.com/MiSTer-Arrow-SoCKit/SNES_MiSTer)
 
 ### Console - 1st and 2nd Gen
